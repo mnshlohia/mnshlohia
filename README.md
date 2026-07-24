@@ -46,12 +46,12 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mnshlohia&show_icons=true&hide_border=true&theme=default&count_private=true" alt="Manish's GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnshlohia&layout=compact&hide_border=true&theme=default" alt="Top languages">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mnshlohia&show_icons=true&hide_border=true&theme=default&count_private=true" alt="Manish's GitHub stats">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mnshlohia&layout=compact&hide_border=true&theme=default" alt="Top languages">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mnshlohia&hide_border=true" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com/?user=mnshlohia&hide_border=true" alt="GitHub streak">
 </p>
 
 ---
